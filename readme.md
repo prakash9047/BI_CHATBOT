@@ -1,39 +1,66 @@
 🧠 AI-Powered Business Intelligence Chatbot
 
-An end-to-end AI-driven Business Intelligence platform that enables users to interact with business data using natural language. The system supports SQL query generation, document-based Q&A (RAG), visual analytics, user authentication, admin control, and real-time chat capabilities.
+An end-to-end AI-driven Business Intelligence platform enabling natural language interaction with business data. Supports SQL query generation, RAG document chat, interactive visual analytics, authentication, and admin management.
 
 🚀 Key Features
 
-Natural Language to SQL using GPT + LangChain
+Natural language → SQL with GPT + LangChain
 
-Document Q&A using RAG with ChromaDB & embeddings
+Document Q&A using RAG + ChromaDB
 
-Interactive visual analytics (bar, line, pie charts & tables)
+Interactive visualizations (Bar/Line/Pie/Tables)
 
-User authentication with JWT (signup, login, admin roles)
+JWT authentication (user + admin roles)
 
-Chat history & file uploads (PDF/DOCX/TXT)
+Chat history and document upload support
 
-Admin dashboard for user management & usage stats
+Admin dashboard and profile settings
 
-Light/Dark theme UI & profile customization
+Light/Dark theme UI
+
+🔧 Installation & Setup
+1️⃣ Create & Activate Virtual Environment
+# Create venv
+python -m venv venv
+
+# Activate (Windows)
+venv\Scripts\activate
+
+# Activate (Mac / Linux)
+source venv/bin/activate
+
+2️⃣ Install Python Dependencies
+pip install -r requirements.txt
+
+3️⃣ Install Frontend Dependencies
+
+Go to the frontend folder and install npm packages:
+
+cd frontend
+npm install
+
+▶️ Running the Application
+Run Backend
+cd backend
+python main.py
+
+Run Frontend
+cd frontend
+npm run dev
+
+Access Application
+
+After running the frontend, open the link provided in the terminal, typically:
+
+http://localhost:5173
 
 🏗️ Tech Stack
 Layer	Technologies
-Frontend	React, Vite, TailwindCSS, Axios, Recharts
+Frontend	React, Vite, Tailwind, Axios, Recharts
 Backend	FastAPI, Python, SQLAlchemy, JWT
 AI / RAG	LangChain, OpenAI, ChromaDB
-Databases	SQLite (auth), MySQL (BI data), ChromaDB (vectors)
-Other	bcrypt, Framer Motion
-📂 Architecture Overview
-Frontend (React) → Axios → FastAPI Backend → Auth & Middleware
-→ AI SQL Agent / RAG Engine → MySQL / SQLite / ChromaDB → Response + Visuals
-
-💡 What It Can Do
-
-Ask: “Show quarterly revenue trends” → returns SQL result + line chart
-
-Upload PDF and ask: “Summarize chapter 3” → RAG-based response
-<img width="1913" height="1078" alt="Screenshot 2025-11-24 221843" src="https://github.com/user-attachments/assets/fe7a855c-c8a0-4f44-b00c-1a00608370dd" />
-
-Manage users and stats from admin dashboard
+Databases	SQLite, MySQL, ChromaDB
+Tools	bcrypt, Framer Motion
+📂 System Architecture
+Frontend (React) → Axios → FastAPI → SQL/RAG Engine
+→ SQLite / MySQL / ChromaDB → Visualizations → UI
